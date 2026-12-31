@@ -11,8 +11,10 @@ rabbitmq:4.2.2-management-alpine
 mongodb/mongodb-enterprise-server:8.0.16-rc1-ubi9
 qdrant/qdrant:v1.16-gpu-nvidia
 n8nio/n8n:2.1.1
+#k3s需要的镜像
 rancher/mirrored-pause:3.10.2
 rancher/klipper-helm:v0.14.2-build20261207
 rancher/local-path-provisioner:v0.0.38
 rancher/mirrored-coredns-coredns:1.15.0
 rancher/mirrored-metrics-server:v0.9.1
+rancher/mirrored-library-busybox:1.38.0
